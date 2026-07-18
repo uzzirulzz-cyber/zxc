@@ -1,8 +1,9 @@
 "use client";
 
-import { Sparkles, Twitter, Instagram, Facebook, Youtube, ArrowRight } from "lucide-react";
+import { Twitter, Instagram, Facebook, Youtube, ArrowRight, Repeat } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Logo } from "./logo";
 
 const footerLinks = [
   {
@@ -57,18 +58,26 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
           <div className="col-span-2">
-            <a href="#" className="flex items-center gap-2 mb-4">
-              <div className="h-9 w-9 rounded-xl bg-gradient-to-br from-royal to-emerald-accent grid place-items-center">
-                <Sparkles className="h-5 w-5 text-white" strokeWidth={2.5} />
-              </div>
+            <a href="#" className="inline-flex items-center gap-2 mb-4">
+              <Logo size={36} showText={false} />
               <span className="font-heading font-bold text-lg">
-                Drip<span className="text-royal">Again</span>
+                Drip<span className="text-royal"> Again</span>
               </span>
             </a>
             <p className="text-sm text-white/70 max-w-xs leading-relaxed">
               Premium Fashion. Worn Once. Loved Again. The world's most trusted
               second-hand fashion marketplace.
             </p>
+            {/* BUY | SELL | REPEAT slogan */}
+            <div className="mt-4 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10">
+              <span className="text-xs font-semibold text-white">BUY</span>
+              <span className="text-xs text-white/30">|</span>
+              <span className="text-xs font-semibold text-royal">SELL</span>
+              <span className="text-xs text-white/30">|</span>
+              <span className="text-xs font-semibold text-white inline-flex items-center gap-1">
+                <Repeat className="h-3 w-3" /> REPEAT
+              </span>
+            </div>
             <div className="flex gap-2 mt-5">
               {[Instagram, Twitter, Facebook, Youtube].map((Icon, i) => (
                 <a
@@ -107,7 +116,7 @@ export function SiteFooter() {
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="text-xs text-white/60">
-            © 2026 DripAgain, Inc. All rights reserved. Premium resale, reimagined.
+            © 2026 Drip Again, Inc. All rights reserved. Premium resale, reimagined.
           </div>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-white/60">
             <a href="#" className="hover:text-white">Privacy</a>

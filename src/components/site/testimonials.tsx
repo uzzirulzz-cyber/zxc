@@ -13,11 +13,11 @@ export function Testimonials() {
             Loved by 180K+ members
           </div>
           <h2 className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-balance">
-            Real stories from the DripAgain community.
+            Real stories from the Drip Again community.
           </h2>
           <p className="mt-4 text-muted-foreground">
             From first-time buyers to seasoned resellers — see why people choose
-            DripAgain for premium second-hand fashion.
+            Drip Again for premium second-hand fashion.
           </p>
         </div>
 

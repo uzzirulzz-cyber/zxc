@@ -88,7 +88,7 @@ export function PaymentsSection() {
                 <div className="flex items-start justify-between">
                   <div>
                     <div className="text-[10px] uppercase tracking-widest text-white/60">
-                      DripAgain Wallet
+                      Drip Again Wallet
                     </div>
                     <div className="font-heading font-bold text-lg mt-0.5">
                       Premium Member

@@ -1,4 +1,4 @@
-// DripAgain mock marketplace data
+// Drip Again mock marketplace data
 // All data is illustrative for the premium demo experience
 
 export type Condition = "New with tags" | "Like new" | "Gently used" | "Good" | "Vintage";

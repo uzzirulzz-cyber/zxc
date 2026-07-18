@@ -26,6 +26,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { useMarketplace } from "@/lib/store";
+import { Logo } from "./logo";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
@@ -65,17 +66,7 @@ export function SiteHeader() {
           <div className="flex h-16 lg:h-18 items-center justify-between gap-4">
             {/* Logo */}
             <a href="#" className="flex items-center gap-2 shrink-0">
-              <div className="relative h-9 w-9 rounded-xl bg-gradient-to-br from-royal to-emerald-accent flex items-center justify-center shadow-glow-royal">
-                <Sparkles className="h-5 w-5 text-white" strokeWidth={2.5} />
-              </div>
-              <div className="flex flex-col leading-none">
-                <span className="font-heading font-bold text-lg tracking-tight">
-                  Drip<span className="text-royal">Again</span>
-                </span>
-                <span className="text-[10px] text-muted-foreground hidden sm:block">
-                  Premium resale fashion
-                </span>
-              </div>
+              <Logo size={36} tagline />
             </a>
 
             {/* Desktop nav */}
@@ -175,7 +166,7 @@ export function SiteHeader() {
                   </DropdownMenuItem>
                   <DropdownMenuSeparator />
                   <DropdownMenuItem>
-                    <Store className="mr-2 h-4 w-4" /> Sell on DripAgain
+                    <Store className="mr-2 h-4 w-4" /> Sell on Drip Again
                   </DropdownMenuItem>
                   <DropdownMenuItem>
                     <LayoutDashboard className="mr-2 h-4 w-4" /> Dashboard

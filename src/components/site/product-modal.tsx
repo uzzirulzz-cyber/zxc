@@ -294,7 +294,7 @@ export function ProductModal({ product, onClose, onView }: Props) {
                     <Row label="Category" value={product.category} />
                     <Row label="Size" value={product.size} />
                     <Row label="Color" value={product.color} />
-                    <Row label="Authenticity" value="Verified by DripAgain experts" />
+                    <Row label="Authenticity" value="Verified by Drip Again experts" />
                   </TabsContent>
                   <TabsContent value="reviews" className="mt-3 text-sm space-y-3">
                     {[

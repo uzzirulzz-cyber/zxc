@@ -61,7 +61,7 @@ export function HowItWorks() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-14">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-foreground/5 text-xs font-semibold mb-3">
-            How DripAgain works
+            How Drip Again works
           </div>
           <h2 className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-balance">
             Buying and selling, beautifully simple.
@@ -78,7 +78,7 @@ export function HowItWorks() {
             <div className="h-9 w-9 rounded-xl bg-royal text-white grid place-items-center font-heading font-bold">
               1
             </div>
-            <h3 className="font-heading font-bold text-xl">Buying on DripAgain</h3>
+            <h3 className="font-heading font-bold text-xl">Buying on Drip Again</h3>
           </div>
           <div className="grid md:grid-cols-3 gap-4 lg:gap-6">
             {buySteps.map((step, i) => (
@@ -111,7 +111,7 @@ export function HowItWorks() {
             <div className="h-9 w-9 rounded-xl bg-emerald-accent text-white grid place-items-center font-heading font-bold">
               2
             </div>
-            <h3 className="font-heading font-bold text-xl">Selling on DripAgain</h3>
+            <h3 className="font-heading font-bold text-xl">Selling on Drip Again</h3>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
             {sellSteps.map((step, i) => (

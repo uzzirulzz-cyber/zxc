@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, Sparkles, Star, ShieldCheck, Leaf } from "lucide-react";
+import { ArrowRight, Sparkles, Star, ShieldCheck, Leaf, Repeat } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { heroFloatingProducts } from "@/lib/data";
 import Image from "next/image";
@@ -28,6 +28,17 @@ export function Hero() {
               </span>
               <span className="text-foreground/80">2,841 new drops this week</span>
               <span className="text-royal font-semibold">Live now</span>
+            </div>
+
+            {/* BUY | SELL | REPEAT slogan */}
+            <div className="inline-flex items-center gap-2 mb-6">
+              <span className="text-xs font-bold tracking-widest text-foreground">BUY</span>
+              <span className="text-xs text-muted-foreground/40">|</span>
+              <span className="text-xs font-bold tracking-widest text-royal">SELL</span>
+              <span className="text-xs text-muted-foreground/40">|</span>
+              <span className="text-xs font-bold tracking-widest text-foreground inline-flex items-center gap-1">
+                <Repeat className="h-3 w-3" /> REPEAT
+              </span>
             </div>
 
             <h1 className="font-heading font-extrabold text-4xl sm:text-5xl lg:text-6xl xl:text-7xl leading-[1.05] text-balance">

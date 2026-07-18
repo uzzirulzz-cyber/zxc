@@ -10,13 +10,13 @@ import {
   Eye,
   EyeOff,
   ShieldCheck,
-  Sparkles,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Separator } from "@/components/ui/separator";
 import { useMarketplace } from "@/lib/store";
+import { LogoMark } from "./logo";
 
 export function AuthModal() {
   const { authOpen, authMode, setAuthOpen, setAuthMode } = useMarketplace();
@@ -55,8 +55,8 @@ export function AuthModal() {
                 <div className="absolute -bottom-12 -right-12 h-40 w-40 rounded-full bg-white/10 blur-2xl" />
                 <div className="relative h-full flex flex-col">
                   <div className="flex items-center gap-2 mb-6">
-                    <Sparkles className="h-5 w-5" />
-                    <span className="font-heading font-bold">DripAgain</span>
+                    <LogoMark size={28} />
+                    <span className="font-heading font-bold">Drip Again</span>
                   </div>
                   <div className="mt-auto">
                     <h3 className="font-heading font-bold text-xl leading-tight mb-2">

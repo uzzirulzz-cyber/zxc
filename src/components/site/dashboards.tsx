@@ -199,7 +199,7 @@ function BuyerDashboard() {
         <div>
           <h3 className="font-heading font-bold text-xl">Welcome back, Alex</h3>
           <p className="text-sm text-muted-foreground">
-            Here's a snapshot of your DripAgain activity.
+            Here's a snapshot of your Drip Again activity.
           </p>
         </div>
         <div className="flex gap-2">
@@ -405,7 +405,7 @@ function AdminDashboard() {
         <div>
           <h3 className="font-heading font-bold text-xl">Marketplace overview</h3>
           <p className="text-sm text-muted-foreground">
-            Real-time metrics across the DripAgain platform.
+            Real-time metrics across the Drip Again platform.
           </p>
         </div>
         <div className="flex gap-2">

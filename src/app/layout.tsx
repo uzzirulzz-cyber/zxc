@@ -25,11 +25,11 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "DripAgain — Premium Fashion. Worn Once. Loved Again.",
+  title: "Drip Again — Premium Fashion. Worn Once. Loved Again.",
   description:
-    "Shop authenticated pre-owned fashion from top brands. Save money, reduce waste, and refresh your wardrobe on DripAgain — the premium second-hand fashion marketplace.",
+    "Drip Again is the premium second-hand fashion marketplace. Buy and sell authenticated pre-owned clothing, sneakers, bags, and streetwear. Buy. Sell. Repeat.",
   keywords: [
-    "DripAgain",
+    "Drip Again",
     "second-hand fashion",
     "pre-owned clothing",
     "luxury resale",
@@ -38,24 +38,26 @@ export const metadata: Metadata = {
     "authenticated sneakers",
     "designer bags",
     "vintage clothing",
+    "buy sell repeat",
   ],
-  authors: [{ name: "DripAgain" }],
+  authors: [{ name: "Drip Again" }],
   icons: {
     icon: "/logo.svg",
+    apple: "/logo.svg",
   },
   openGraph: {
-    title: "DripAgain — Premium Fashion. Worn Once. Loved Again.",
+    title: "Drip Again — Premium Fashion. Worn Once. Loved Again.",
     description:
-      "Shop authenticated pre-owned fashion from top brands. Save money, reduce waste, and refresh your wardrobe.",
-    url: "https://dripagain.com",
-    siteName: "DripAgain",
+      "Buy and sell authenticated pre-owned fashion. Save money, reduce waste, refresh your wardrobe. Buy. Sell. Repeat.",
+    url: "https://dripgain.com",
+    siteName: "Drip Again",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "DripAgain — Premium Fashion. Worn Once. Loved Again.",
+    title: "Drip Again — Premium Fashion. Worn Once. Loved Again.",
     description:
-      "Shop authenticated pre-owned fashion from top brands. Save money, reduce waste, and refresh your wardrobe.",
+      "Buy and sell authenticated pre-owned fashion. Save money, reduce waste, refresh your wardrobe. Buy. Sell. Repeat.",
   },
 };
 
